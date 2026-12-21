@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Loja da Barbearia — Produtos</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-pagina="loja">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div>
+        <h1>Barbearia</h1>
+        <p class="subtitle">Produtos para manter o corte e o acabamento em dia</p>
+      </div>
+      <div class="topbar-acoes">
+        <a class="btn-agendar" href="index.html">Voltar para serviços</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="loja" aria-labelledby="titulo-loja">
+      <div class="section-header">
+        <h2 id="titulo-loja">Lojinha da Barbearia</h2>
+        <p>Selecione um item para montar a mensagem e encomendar direto pelo WhatsApp.</p>
+      </div>
+
+      <div class="grid-servicos">
+        <article class="card">
+          <span class="card-tag">Finalização</span>
+          <div class="card-icon" aria-hidden="true">🧽</div>
+          <h3>Esponja para degradê</h3>
+          <p>Texturizador para definição de cachos, crespos e acabamento rápido.</p>
+          <div class="card-rating">★★★★★ 4.9</div>
+          <strong class="card-preco">R$ 15,00</strong>
+          <button
+            class="btn-encomendar"
+            type="button"
+            data-produto="Esponja para degradê"
+            data-preco="R$ 15,00"
+          >
+            Encomendar no WhatsApp
+          </button>
+        </article>
+
+        <article class="card">
+          <span class="card-tag">Acessório</span>
+          <div class="card-icon" aria-hidden="true">🧣</div>
+          <h3>Durag</h3>
+          <p>Faixa de compressão para manter ondas, alinhamento e umidade dos fios.</p>
+          <div class="card-rating">★★★★★ 4.8</div>
+          <strong class="card-preco">R$ 35,00</strong>
+          <button
+            class="btn-encomendar"
+            type="button"
+            data-produto="Durag"
+            data-preco="R$ 35,00"
+          >
+            Encomendar no WhatsApp
+          </button>
+        </article>
+
+        <article class="card">
+          <span class="card-tag">Acessório</span>
+          <div class="card-icon" aria-hidden="true">🪮</div>
+          <h3>Pente profissional</h3>
+          <p>Ideal para pentear, alinhar e finalizar sem quebrar os fios.</p>
+          <div class="card-rating">★★★★☆ 4.7</div>
+          <strong class="card-preco">R$ 20,00</strong>
+          <button
+            class="btn-encomendar"
+            type="button"
+            data-produto="Pente profissional"
+            data-preco="R$ 20,00"
+          >
+            Encomendar no WhatsApp
+          </button>
+        </article>
+
+        <article class="card">
+          <span class="card-tag">Cuidados</span>
+          <div class="card-icon" aria-hidden="true">🧴</div>
+          <h3>Creme para pentear / Pomada matte</h3>
+          <p>Hidratação diária e fixação natural sem brilho excessivo.</p>
+          <div class="card-rating">★★★★★ 4.9</div>
+          <strong class="card-preco">R$ 35,00</strong>
+          <button
+            class="btn-encomendar"
+            type="button"
+            data-produto="Creme para pentear / Pomada matte"
+            data-preco="R$ 35,00"
+          >
+            Encomendar no WhatsApp
+          </button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p><strong>Endereço:</strong> Rua Cruzeiro do Sul, S/N — Ponto de referência: Estação Manoel Feio</p>
+    <p>© 2026 Barbearia. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
